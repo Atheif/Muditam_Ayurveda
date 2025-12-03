@@ -1,0 +1,67 @@
+{
+  "page": {
+    "components": [
+      {
+        "type": "text",
+        "value": "Welcome to AppDrop",
+        "size": 24,
+        "weight": "bold",
+        "align": "center",
+        "padding": 16
+      },
+      {
+        "type": "banner",
+        "image": "https://picsum.photos/800/180?random=1",
+        "height": 180,
+        "padding": 16,
+        "radius": 12
+      },
+      {
+        "type": "carousel",
+        "images": [
+          "https://picsum.photos/400/200?random=2",
+          "https://picsum.photos/400/200?random=3",
+          "https://picsum.photos/400/200?random=4"
+        ],
+        "height": 200,
+        "autoPlay": true,
+        "padding": 12
+      },
+      {
+        "type": "text",
+        "value": "Featured Products",
+        "size": 20,
+        "weight": "semibold",
+        "align": "left",
+        "padding": 16
+      },
+      {
+        "type": "grid",
+        "images": [
+          "https://picsum.photos/200/200?random=5",
+          "https://picsum.photos/200/200?random=6",
+          "https://picsum.photos/200/200?random=7",
+          "https://picsum.photos/200/200?random=8"
+        ],
+        "columns": 2,
+        "spacing": 10,
+        "padding": 16
+      },
+      {
+        "type": "video",
+        "url": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+        "autoPlay": false,
+        "height": 250,
+        "padding": 16
+      },
+      {
+        "type": "text",
+        "value": "Thank you for using AppDrop!",
+        "size": 16,
+        "weight": "normal",
+        "align": "center",
+        "padding": 20
+      }
+    ]
+  }
+}
